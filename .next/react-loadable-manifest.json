@@ -10,12 +10,5 @@
     "files": [
       "static/chunks/_app-pages-browser_node_modules_leaflet_dist_leaflet-src_js.js"
     ]
-  },
-  "components\\MapSection.tsx -> leaflet/dist/leaflet.css": {
-    "id": "components\\MapSection.tsx -> leaflet/dist/leaflet.css",
-    "files": [
-      "static/css/_app-pages-browser_node_modules_leaflet_dist_leaflet_css.css",
-      "static/chunks/_app-pages-browser_node_modules_leaflet_dist_leaflet_css.js"
-    ]
   }
 }

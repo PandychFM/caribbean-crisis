@@ -74,7 +74,14 @@ export default function MapSection() {
       if (typeof window === 'undefined') return
 
       const L = (await import('leaflet')).default
-      await import('leaflet/dist/leaflet.css')
+
+      // Load Leaflet CSS from CDN to avoid TypeScript module resolution issues
+      if (typeof document !== 'undefined') {
+        const cssLink = document.createElement('link')
+        cssLink.rel = 'stylesheet'
+        cssLink.href = 'https://unpkg.com/leaflet/dist/leaflet.css'
+        document.head.appendChild(cssLink)
+      }
 
       if (!mapRef.current || leafletMapRef.current) return
 
