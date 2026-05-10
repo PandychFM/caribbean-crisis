@@ -1,14 +1,14 @@
 {
   "app\\page.tsx -> @/components/MapSection": {
-    "id": "app\\page.tsx -> @/components/MapSection",
+    "id": 1486,
     "files": [
-      "static/chunks/_app-pages-browser_components_MapSection_tsx.js"
+      "static/chunks/486.b898a51fcacbf4c8.js"
     ]
   },
   "components\\MapSection.tsx -> leaflet": {
-    "id": "components\\MapSection.tsx -> leaflet",
+    "id": 7691,
     "files": [
-      "static/chunks/_app-pages-browser_node_modules_leaflet_dist_leaflet-src_js.js"
+      "static/chunks/d0deef33.afff9b3bf7059c8b.js"
     ]
   }
 }
